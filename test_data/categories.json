@@ -1,0 +1,42 @@
+[
+    {
+        "category": "Chemicals",
+        "url": "/collections/chemicals"
+    },
+    {
+        "category": "Electrical",
+        "url": "/collections/electrical"
+    },
+    {
+        "category": "Fasteners",
+        "url": "/collections/fasteners-wf"
+    },
+    {
+        "category": "Hardware",
+        "url": "/collections/hardware"
+    },
+    {
+        "category": "Hydraulics",
+        "url": "/collections/hydraulics"
+    },
+    {
+        "category": "Material Handling",
+        "url": "/collections/material-handling"
+    },
+    {
+        "category": "Safety",
+        "url": "/collections/safety"
+    },
+    {
+        "category": "Storage Equipment",
+        "url": "/collections/storage-equipment"
+    },
+    {
+        "category": "Tools",
+        "url": "/collections/tools"
+    },
+    {
+        "category": "Welding",
+        "url": "/collections/welding"
+    }
+]

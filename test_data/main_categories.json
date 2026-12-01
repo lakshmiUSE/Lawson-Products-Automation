@@ -1,0 +1,15 @@
+{
+    "main_categories": [
+        "Chemicals",
+        "Electrical",
+        "Fasteners",
+        "Hardware",
+        "Hydraulics",
+        "Material Handling",
+        "Safety",
+        "Storage Equipment",
+        "Tools"
+    ],
+    "subcategory": "Screws",
+    "child_category": "Machine Screws"
+}
